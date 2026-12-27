@@ -1,0 +1,45 @@
+name: Update V2Ray Subscription
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "*-*.txt"
+      - "merge_subscriptions.py"
+      - ".github/workflows/update-subscription.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-subscription
+  cancel-in-progress: false
+
+jobs:
+  merge-and-upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Merge config files into subscription.txt
+        run: python merge_subscriptions.py --output subscription.txt
+
+      - name: Commit and push subscription.txt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add subscription.txt
+          if git diff --staged --quiet; then
+            echo "subscription.txt is already up to date."
+          else
+            git commit -m "chore: update subscription.txt"
+            git push
+          fi
