@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - "*-*.txt"
+      - "configs/*.txt"
       - "merge_subscriptions.py"
       - ".github/workflows/update-subscription.yml"
   workflow_dispatch:
@@ -30,7 +30,7 @@ jobs:
           python-version: "3.12"
 
       - name: Merge config files into subscription.txt
-        run: python merge_subscriptions.py --output subscription.txt
+        run: python merge_subscriptions.py --input-dir configs --output subscription.txt
 
       - name: Commit and push subscription.txt
         run: |

@@ -1,5 +1,0 @@
-aether://?protocol=masque&scan=ironclad&ip=v4&transport=h3&sni=chatgpt.com%2Cchess.com#%F0%9F%87%AE%F0%9F%87%B7%20WARP%20H3%20Auto%20-%20%40ZeroBitTeam
-aether://?protocol=masque&scan=ironclad&ip=v4&transport=h3&sni=chatgpt.com%2Cchess.com&opener=stun#%F0%9F%87%AE%F0%9F%87%B7%20WARP%20H3%20STUN%20-%20%40ZeroBitTeam
-aether://?protocol=masque&scan=ironclad&ip=v6&transport=h3&sni=chatgpt.com%2Cchess.com&opener=stun&dialMode=oob.0#%F0%9F%87%AE%F0%9F%87%B7%20WARP%20H3%20OOB%20IPv6%20-%20%40ZeroBitTeam
-aether://?protocol=masque&scan=ironclad&ip=v4&transport=h3&sni=chatgpt.com%2Cchess.com&opener=stun&dialMode=ttl.10#%F0%9F%87%AE%F0%9F%87%B7%20WARP%20H3%20TTL10%20-%20%40ZeroBitTeam
-aether://?protocol=mim&scan=ironclad&ip=v4&transport=h3&sni=chatgpt.com%2Cchess.com&opener=stun&dialMode=Decoy222.auto.chatgpt.com#%F0%9F%87%AE%F0%9F%87%B7%20WARP%20MIM%20H3%20STUN%20Decoy%20-%20%40ZeroBitTeam

@@ -1,2 +1,0 @@
-aether://?protocol=masque&scan=ironclad&ip=v6&transport=h3&sni=chess.com%2Cchatgpt.com&opener=stun&tor=chain&tor_bridges=auto&tor_relays=auto#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F%20WARP%20MASQUE%20H3%20IPv6%20%3E%20Tor%20-%20%40ZeroBitTeam
-aether://162.159.198.1:8095?protocol=masque&scan=ironclad&ip=v4&transport=h3&sni=chess.com%2Cchatgpt.com&opener=stun&tor=chain&tor_bridges=auto&tor_relays=auto&dialMode=Decoy222.auto.chatgpt.com#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F%20WARP%20MASQUE%20H3%20%3E%20Tor%20-%20%40ZeroBitTeam
